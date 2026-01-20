@@ -6,7 +6,15 @@
 
 ###
 
-<p align="left">Sou um desenvolvedor de 28 anos apaixonado por tecnologia e inovação. Atualmente estou graduando em Análise e Desenvolvimento de Sistemas e me dedicando ao estudo de ferramentas modernas de desenvolvimento.<br><br>Minha especialidade é a criação de interfaces modernas e responsivas utilizando HTML, CSS e JavaScript, com foco em React para o frontend e Node.js para o backend. Acredito que a combinação de design atraente e funcionalidade robusta é essencial para criar experiências digitais excepcionais.<br><br>Além disso, aplico Python em projetos voltados para automações de tarefas e análise de dados. Utilizo a linguagem para criar scripts que reduzem o trabalho manual, otimizar fluxos de processos e gerar insights através de tratamento e visualização de informações. Essa experiência me permite integrar soluções de produtividade e inteligência aos sistemas desenvolvidos, unindo a eficiência do backend com a capacidade de tomada de decisões orientada por dados.<br><br>Meu comprometimento com a qualidade e minha atenção aos detalhes me permitem entregar projetos que não apenas atendem, mas superam as expectativas dos clientes. Estou sempre em busca de novos desafios e oportunidades para expandir meus conhecimentos.</p>
+<p align="left">Sou desenvolvedor Full Stack, graduando em Análise e Desenvolvimento de Sistemas, com foco na criação de sistemas web e soluções digitais aplicadas a problemas reais.
+
+Atuo no desenvolvimento de aplicações completas — do planejamento e UI/UX ao front-end, back-end e banco de dados — utilizando tecnologias como HTML, CSS, JavaScript, React e Node.js, sempre priorizando organização, performance e boa experiência do usuário.
+
+Já desenvolvi e comercializei sistemas, incluindo um sistema de controle de empréstimos, além de manter projetos ativos como portfólio profissional, página de links personalizada e aplicações web próprias.
+
+Também utilizo Python no desenvolvimento de scripts de automação de tarefas e otimização de processos, criando soluções que reduzem trabalho manual, aumentam produtividade e apoiam a tomada de decisões.
+
+Busco constantemente novos desafios e oportunidades para aplicar meus conhecimentos na prática, evoluir tecnicamente e entregar soluções eficientes, funcionais e bem estruturadas.</p>
 
 ###
 
