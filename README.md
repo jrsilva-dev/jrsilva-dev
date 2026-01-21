@@ -10,7 +10,7 @@
 
 Atuo no desenvolvimento de aplicações completas — do planejamento e UI/UX ao front-end, back-end e banco de dados — utilizando tecnologias como HTML, CSS, JavaScript, React e Node.js, sempre priorizando organização, performance e boa experiência do usuário.
 
-Já desenvolvi e comercializei sistemas, incluindo um sistema de controle de empréstimos, além de manter projetos ativos como portfólio profissional, página de links personalizada e aplicações web próprias.
+Já desenvolvi e comercializei sistemas, além de manter projetos ativos como portfólio profissional, página de links personalizada e aplicações web próprias.
 
 Também utilizo Python no desenvolvimento de scripts de automação de tarefas e otimização de processos, criando soluções que reduzem trabalho manual, aumentam produtividade e apoiam a tomada de decisões.
 
