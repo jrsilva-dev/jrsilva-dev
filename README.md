@@ -59,11 +59,3 @@ Busco constantemente novos desafios e oportunidades para aplicar meus conhecimen
     <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="whatsapp logo"  />
   </a>
 </div>
-
-###
-
-<div>
-  <a href="https://github.com/jrsilva-dev">
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api?username=jrsilva-dev&layout=compact&show_icons=true&theme=transparent"/>
-  <img height="180cm" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jrsilva-dev&layout=compact&langs_count=8&theme=transparent"/>
-</div>
