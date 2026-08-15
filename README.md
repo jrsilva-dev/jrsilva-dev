@@ -2,7 +2,7 @@
 
 ###
 
-**`Full-Stack Developer | Sistema Web`**
+**`Full-Stack Developer | Sistemas Web sob medida`**
 
 ###
 
