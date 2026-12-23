@@ -1,14 +1,14 @@
-# 💻 Olá! Eu sou Jr. Silva
+# Olá! Eu sou Jr. Silva 👨‍💻
 
 ###
 
-**`Full-Stack Developer | Sistemas Web sob medida`**
+**`Full-Stack Developer`**
 
 ###
 
 <p align="left">Desenvolvedor Full Stack, graduando em Análise e Desenvolvimento de Sistemas, com foco na criação de sistemas web e soluções digitais aplicadas a problemas reais.
 
-Atuo no desenvolvimento de aplicações completas — do planejamento e UI/UX ao front-end, back-end e banco de dados — utilizando tecnologias como HTML, CSS, JavaScript, React e Node.js, sempre priorizando organização, performance e boa experiência do usuário.
+Atuo no desenvolvimento de aplicações completas, do planejamento e UI/UX ao front-end, back-end e banco de dados, utilizando tecnologias como HTML, CSS, JavaScript, React e Node.js, sempre priorizando organização, performance e boa experiência do usuário.
 
 Já desenvolvi e comercializei sistemas, além de manter projetos ativos como portfólio profissional, página de links personalizada e aplicações web próprias.
 
