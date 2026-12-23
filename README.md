@@ -50,16 +50,16 @@ Busco constantemente novos desafios e oportunidades para aplicar meus conhecimen
 <br clear="both">
 
 <div align="left">
-  <a href="https://www.instagram.com/jrsilva.dev/" target="_blank">
+  <a href="https://www.instagram.com/jrsilva.dev/">
     <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="instagram logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/jr-silva-014701296/" target="_blank">
+  <a href="https://www.linkedin.com/in/jr-silva-014701296/">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="linkedin logo"  />
   </a>
-  <a href="https://x.com/Jr_SilvaBlk" target="_blank">
+  <a href="https://x.com/Jr_SilvaBlk">
     <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="twitter logo"  />
   </a>
-  <a href="https://api.whatsapp.com/send/?phone=5584999339597&text=Ol%C3%A1%21+Vi+seu+perfil+e+quero+conversar&type=phone_number&app_absent=0" target="_blank">
+  <a href="https://api.whatsapp.com/send/?phone=5584999339597&text=Ol%C3%A1%21+Vi+seu+perfil+e+quero+conversar&type=phone_number&app_absent=0">
     <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="whatsapp logo"  />
   </a>
 </div>
